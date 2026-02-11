@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For The Future Us</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: 'Great Vibes', cursive;
+}
+
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  border: 1px solid #d4af37;
+  background: transparent;
+  color: #d4af37;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #d4af37;
+  color: #0f172a;
+}
+
+/* PROMISES */
+.promises-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.promise-card {
+  border: 1px solid #d4af37;
+  padding: 20px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.6s ease;
+}
+
+.promise-card.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* TIMELINE */
+.timeline {
+  max-width: 700px;
+  margin: auto;
+  border-left: 2px solid #d4af37;
+  padding-left: 20px;
+  text-align: left;
+}
+
+.timeline-item {
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.year {
+  font-size: 1.5rem;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.6s ease;
+}
+
+.content p {
+  margin: 8px 0;
+}
+
+/* LOCKED */
+.locked-section input {
+  padding: 10px;
+  width: 220px;
+  margin-top: 15px;
+  text-align: center;
+}
+
+#finalMessage {
+  margin-top: 40px;
+  font-size: 1.3rem;
+  opacity: 0;
+  transition: opacity 1s ease;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* PARTICLES */
+.particle {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background: #d4af37;
+  border-radius: 50%;
+  opacity: 0.7;
+  animation: float 4s linear forwards;
+}
+
+@keyframes float {
+  from { transform: translateY(0); opacity: 0.8; }
+  to { transform: translateY(-200px); opacity: 0; }
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>Some promises deserve more than a moment.</h1>
+  <p>From now till the universe stops expanding</p>
+  <button onclick="scrollToSection('promises')">Open</button>
+</section>
+
+<!-- PROMISES -->
+<section id="promises">
+  <h2>Nine Promises</h2>
+
+  <div class="promises-grid">
+    <div class="promise-card">I promise to choose you, especially on the ordinary days.</div>
+    <div class="promise-card">I promise to listen to understand, not just to respond.</div>
+    <div class="promise-card">I promise to be your peace, especially when things feel heavy.</div>
+    <div class="promise-card">I promise to grow into someone you’re proud to stand beside.</div>
+    <div class="promise-card">I promise to celebrate your smallest wins like they count, because they do.</div>
+    <div class="promise-card">I promise to communicate, even when it would be easier to stay silent.</div>
+    <div class="promise-card">I promise to stay patient when life feels overwhelming.</div>
+    <div class="promise-card">I promise to cheer for your dreams loudly in a crowd and just as fiercely in the quiet of a private room.</div>
+    <div class="promise-card">I promise that no distance will ever set us apart, because wherever I go, every road will always lead me back to you.</div>
+  </div>
+
+  <button onclick="scrollToSection('timeline')">Continue →</button>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <h2>For The Future Us</h2>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <div class="year" onclick="toggleYear(this)">2029</div>
+      <div class="content">
+        <h3>We travel somewhere new.</h3>
+        <p>We get lost on purpose.</p>
+        <p>We argue about the direction we should go, yet we end up laughing.</p>
+        <p>We eat food we cannot pronounce.</p>
+        <p>We take blurry pictures and even retain them. We create a memory, and it is our favorite story.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="year" onclick="toggleYear(this)">2030</div>
+      <div class="content">
+        <h3>We realize it was never about the place.</h3>
+        <p>We find a place to sit quietly and discuss that trip.</p>
+        <p>And we realize the best part wasn’t the view.</p>
+        <p>It was how you looked at me in that moment.</p>
+        <p>It was how easy we felt.</p>
+        <p>It was the naturalness of “us.” That was the year we understood that we are ready for a home together.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="year" onclick="toggleYear(this)">2032</div>
+      <div class="content">
+        <h3>We build something that feels permanent.</h3>
+        <p>Perhaps it is a small apartment with bad lighting.</p>
+        <p>Perhaps it’s a business plan jotted down in the middle of the night.</p>
+        <p>Perhaps it is just routines that gradually evolve into rituals.</p>
+        <p>Morning tea.</p>
+        <p>Shared silence. And inside jokes nobody else gets. And that was the year that “someday”, became "now".</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="year" onclick="toggleYear(this)">2035</div>
+      <div class="content">
+        <h3>We look back and smile.</h3>
+        <p>We recall how serious we used to be.</p>
+        <p>How dramatic.</p>
+        <p>hehee</p>
+        <p>And we’re still here.</p>
+        <p>Not because everything was perfect. But because we continued to choose one another. That was the year we realized that every promise made meant exactly what it said.</p>
+      </div>
+    </div>
+
+<!-- 2090 -->
+    <div class="timeline-item">
+      <div class="year" onclick="toggleYear(this)">2090</div>
+      <div class="content">
+        <h3>We move slower.</h3>
+        <p>We don’t rush anywhere anymore.</p>
+        <p>We stay seated for a long time.</p>
+        <p>We may forget many things, but each other, never.</p>
+        <p>You start the story again.</p>
+        <p>I pretend it’s the first time.</p>
+        <p>Our hands fit differently now. Thinner. But they still fit, and that’s enough.</p>
+      </div>
+    </div>
+
+    <!-- 2095 -->
+    <div class="timeline-item">
+      <div class="year" onclick="toggleYear(this)">2095</div>
+      <div class="content">
+        <h3>We start telling our story more often.</h3>
+        <p>A question is posed, how long have we been together?</p>
+        <p>We look at one another before responding.</p>
+        <p>Not because we have forgotten.</p>
+        <p>But because it sounds like something unreal.</p>
+        <p>We talk about 2025.</p>
+        <p>That evening in Citizen's Park.</p>
+        <p>We talk about 2029.</p>
+        <p>The trip.</p>
+        <p>The blurry pictures. We now laugh at how serious we used to be. And somewhere in the middle of the story, we realize we are no longer building a future. We are living it.</p>
+      </div>
+    </div>
+
+    <!-- 2099 -->
+    <div class="timeline-item gold-glow">
+      <div class="year" onclick="toggleYear(this)">2099</div>
+      <div class="content">
+        <h3>We made it.</h3>
+        <p>We look at everything we built.</p>
+        <p>Every year that passed.</p>
+        <p>Every incarnation of us that has ever been.</p>
+        <p>We look back on how dramatic we were back in 2026.</p>
+        <p>hehee</p>
+        <p>And we realize something simple.</p>
+        <p>We didn’t stay because it was easy. We stayed because we meant it. Every promise. Still true. As always.</p>
+      </div>
+    </div>
+
+    <!-- AND BEYOND -->
+    <div class="timeline-item">
+      <div class="year" onclick="toggleYear(this)">And beyond.....</div>
+      <div class="content">
+        <p>We will always end up bumping into each other, no matter the form, or shape.</p>
+        <p>Some random evening on a random road, or in another classroom.</p>
+        <p>Once again, in a different form, I am sure we will unfold beyond time itself. Forever.</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- LOCKED -->
+<section class="locked-section">
+  <h2>One Last Thing.</h2>
+  <p>Enter the date that changed everything.</p>
+  <input type="text" id="secretInput" placeholder="DD/MM/YYYY">
+  <button onclick="checkSecret()">Unlock</button>
+
+  <div id="finalMessage">
+This was never just about a single day or a few carefully chosen words. This was about every ordinary moment that we've decided to hold onto each other through, every difficult season we've chosen to grow through and not walk away from. The future we've been imagining was never at any time distant, uncertain, or unclear, simply because with you, it has been and will continue to be close, steady, and real. As wherever the rest of this life takes us, and however the rest of the years unfold, my answer will never be different: I choose you, again and again. I love you. Thank you baby. I love you the most. I WIN HEHE BLEHH.
+  </div>
+</section>
+
+<script>
+function scrollToSection(id) {
+  document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+}
+
+window.addEventListener("scroll", () => {
+  document.querySelectorAll(".promise-card").forEach((card, index) => {
+    const rect = card.getBoundingClientRect();
+    if (rect.top < window.innerHeight - 50) {
+      setTimeout(() => {
+        card.classList.add("visible");
+      }, index * 200);
+    }
+  });
+});
+
+function toggleYear(element) {
+  const content = element.nextElementSibling;
+
+  if (content.style.maxHeight) {
+    content.style.maxHeight = null;
+  } else {
+    document.querySelectorAll(".content").forEach(item => {
+      item.style.maxHeight = null;
+    });
+    content.style.maxHeight = content.scrollHeight + "px";
+
+    if (element.innerText === "2099") {
+      launchParticles();
+    }
+  }
+}
+
+function checkSecret() {
+  const input = document.getElementById("secretInput").value.trim();
+  const message = document.getElementById("finalMessage");
+
+  if (input === "14/11/2025") {  // CHANGE THIS DATE
+    message.style.opacity = 1;
+  }
+}
+
+function launchParticles() {
+  for (let i = 0; i < 25; i++) {
+    const particle = document.createElement("div");
+    particle.classList.add("particle");
+    particle.style.left = Math.random() * window.innerWidth + "px";
+    particle.style.bottom = "0px";
+    document.body.appendChild(particle);
+
+    setTimeout(() => {
+      particle.remove();
+    }, 4000);
+  }
+}
+</script>
+
+</body>
+</html>
